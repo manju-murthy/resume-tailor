@@ -1,0 +1,31 @@
+# Personal Files
+my-resume/
+personal-resume/
+**/my-*
+**/personal-*
+my-story-bank.md
+my-master-resume.md
+my-master-resume.pdf
+my-master-resume.docx
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Tailored Resume Archives
+tailored/
+archive/
+draft/
+
+# Common file types (for personal use)
+*.docx
+*.pdf
+*.xlsx

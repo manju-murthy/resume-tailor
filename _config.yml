@@ -1,0 +1,20 @@
+# GitHub Pages Jekyll Configuration
+
+title: Resume Tailor
+description: A comprehensive framework for crafting high-impact resumes for Senior and Staff PM and TPM roles
+url: https://[your-username].github.io/resume-tailor
+
+# Theme
+theme: jekyll-theme-minimal
+remote_theme: pages-themes/minimal@v0.2.0
+
+# Plugins
+plugins:
+  - jekyll-remote-theme
+
+# Site settings
+show_downloads: false
+google_analytics:
+
+# Custom settings
+author: Resume Tailor Community
